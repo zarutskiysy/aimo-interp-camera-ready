@@ -1,0 +1,8 @@
+{
+ "coef": 0.8132279110396575,
+ "intercept": -1.4530006433322615,
+ "prior_shift": 0.0,
+ "train_n": 1040,
+ "train_prior": 0.4375,
+ "calib": "ours_conj"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "cfg": "Qwen3.5-4B",
+    "n": 600,
+    "alpha": 10000.0,
+    "mu_max_difference": 1.1761983254032771e-07,
+    "sd_max_difference": 2.8349553038431452e-08,
+    "weight_max_difference": 4.056842379390746e-10,
+    "bias_difference": 9.522895361158135e-09
+  },
+  {
+    "cfg": "Olmo-3-7B-Think",
+    "n": 600,
+    "alpha": 10000.0,
+    "mu_max_difference": 4.83194988021296e-07,
+    "sd_max_difference": 1.0622602308885121e-07,
+    "weight_max_difference": 4.5968543381513793e-10,
+    "bias_difference": 5.3542574818266075e-09
+  },
+  {
+    "cfg": "gpt-oss-120b-medium",
+    "n": 300,
+    "alpha": 3162.2776601683795,
+    "mu_max_difference": 6.0221354260647786e-05,
+    "sd_max_difference": 4.796327175426995e-06,
+    "weight_max_difference": 4.617788790239885e-10,
+    "bias_difference": 4.1459020660994383e-08
+  },
+  {
+    "cfg": "Skywork-OR1-Math-7B",
+    "n": 600,
+    "alpha": 10000.0,
+    "mu_max_difference": 1.8310546892053026e-06,
+    "sd_max_difference": 5.8800714075601945e-08,
+    "weight_max_difference": 4.2281099281449297e-10,
+    "bias_difference": 2.7794136769898614e-08
+  },
+  {
+    "cfg": "gpt-oss-120b-low",
+    "n": 300,
+    "alpha": 3162.2776601683795,
+    "mu_max_difference": 0.00010416666646051453,
+    "sd_max_difference": 2.4829274423154857e-06,
+    "weight_max_difference": 7.796274667515313e-10,
+    "bias_difference": 6.022337628586172e-09
+  },
+  {
+    "cfg": "DeepSeek-R1-0528-Qwen3-8B",
+    "n": 600,
+    "alpha": 10000.0,
+    "mu_max_difference": 1.2207031261368684e-06,
+    "sd_max_difference": 7.434951365681286e-08,
+    "weight_max_difference": 4.622993498432093e-10,
+    "bias_difference": 4.948201870469404e-08
+  },
+  {
+    "cfg": "gpt-oss-120b-high",
+    "n": 300,
+    "alpha": 3162.2776601683795,
+    "mu_max_difference": 0.00010416666646051453,
+    "sd_max_difference": 4.393542781144788e-06,
+    "weight_max_difference": 4.6352591903664475e-10,
+    "bias_difference": 6.021800835753766e-08
+  }
+]

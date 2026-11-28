@@ -1,0 +1,153 @@
+holdout TM: n=71 prior 0.732
+holdout TS: n=34 prior 0.706
+holdout DS: n=52 prior 0.212
+Qwen3.5-4B: train problems 600 (pool300 300), C cells 251, C cells outside probe set 0
+   WB        rho 0.643 (pool300 0.594) alpha 10000.0
+   WB_early  rho 0.419 (pool300 0.381) alpha 3162.2776601683795
+   TEXT      rho 0.368 (pool300 0.281) alpha 1000.0
+   CONST     rho -0.119 (pool300 -0.184) alpha nan
+   TEXT_R1   rho 0.418 (pool300 0.342) alpha 1.0
+   WB full refit vs shipped: max|dw| 1.16e-09, |db| 0.00e+00
+Skywork-OR1-Math-7B: train problems 600 (pool300 300), C cells 302, C cells outside probe set 0
+   WB        rho 0.592 (pool300 0.650) alpha 10000.0
+   WB_early  rho 0.398 (pool300 0.430) alpha 10000.0
+   TEXT      rho 0.352 (pool300 0.338) alpha 3162.2776601683795
+   CONST     rho -0.086 (pool300 -0.076) alpha nan
+   TEXT_R1   rho 0.386 (pool300 0.390) alpha 1.0
+   WB full refit vs shipped: max|dw| 9.31e-10, |db| 0.00e+00
+Olmo-3-7B-Think: train problems 600 (pool300 300), C cells 121, C cells outside probe set 0
+   WB        rho 0.618 (pool300 0.602) alpha 10000.0
+   WB_early  rho 0.430 (pool300 0.421) alpha 10000.0
+   TEXT      rho 0.370 (pool300 0.358) alpha 3162.2776601683795
+   CONST     rho -0.096 (pool300 -0.083) alpha nan
+   TEXT_R1   rho 0.426 (pool300 0.413) alpha 1.0
+   WB full refit vs shipped: max|dw| 9.31e-10, |db| 5.96e-08
+DeepSeek-R1-0528-Qwen3-8B: train problems 600 (pool300 300), C cells 124, C cells outside probe set 0
+   WB        rho 0.530 (pool300 0.506) alpha 10000.0
+   WB_early  rho 0.304 (pool300 0.273) alpha 10000.0
+   TEXT      rho 0.350 (pool300 0.278) alpha 3162.2776601683795
+   CONST     rho -0.063 (pool300 -0.072) alpha nan
+   TEXT_R1   rho 0.407 (pool300 0.381) alpha 1.0
+   WB full refit vs shipped: max|dw| 9.31e-10, |db| 0.00e+00
+gpt-oss-120b-high: train problems 300 (pool300 300), C cells 52, C cells outside probe set 0
+   WB        rho 0.441 (pool300 0.441) alpha 3162.2776601683795
+   WB_early  rho 0.317 (pool300 0.317) alpha 10000.0
+   TEXT      rho 0.207 (pool300 0.207) alpha 316.2277660168379
+   CONST     rho -0.089 (pool300 -0.089) alpha nan
+   TEXT_R1   rho 0.314 (pool300 0.314) alpha 1.0
+   WB full refit vs shipped: max|dw| 1.00e-09, |db| 0.00e+00
+gpt-oss-120b-low: train problems 300 (pool300 300), C cells 91, C cells outside probe set 0
+   WB        rho 0.562 (pool300 0.562) alpha 3162.2776601683795
+   WB_early  rho 0.472 (pool300 0.472) alpha 10000.0
+   TEXT      rho 0.329 (pool300 0.329) alpha 1.0
+   CONST     rho -0.051 (pool300 -0.051) alpha nan
+   TEXT_R1   rho 0.422 (pool300 0.422) alpha 1.0
+   WB full refit vs shipped: max|dw| 1.86e-09, |db| 0.00e+00
+gpt-oss-120b-medium: train problems 300 (pool300 300), C cells 99, C cells outside probe set 0
+   WB        rho 0.555 (pool300 0.555) alpha 3162.2776601683795
+   WB_early  rho 0.476 (pool300 0.476) alpha 3162.2776601683795
+   TEXT      rho 0.337 (pool300 0.337) alpha 1.0
+   CONST     rho -0.075 (pool300 -0.075) alpha nan
+   TEXT_R1   rho 0.437 (pool300 0.437) alpha 1.0
+   WB full refit vs shipped: max|dw| 1.40e-09, |db| 1.19e-07
+
+WB OOF vs shipped probe_cells.parquet: n 1040, max|d| 3.70e-06
+calib WB        coef 0.8132 intercept -1.4530  AUROC(p_logit) 0.715
+calib WB_early  coef 0.4824 intercept -0.8555  AUROC(p_logit) 0.621
+calib TEXT      coef 0.3213 intercept -0.6427  AUROC(p_logit) 0.573
+calib CONST     coef -0.0782 intercept -0.1723  AUROC(p_logit) 0.481
+calib TEXT_R1   coef 0.3228 intercept -0.6306  AUROC(p_logit) 0.580
+
+(a) grouped CV
+    track       arm     n   prior     acc   auroc  pred_pos
+0    Main        WB  1040  0.4375  0.6672  0.7116    0.3957
+1    Main  WB_early  1040  0.4375  0.6085  0.6154    0.2827
+2    Main      TEXT  1040  0.4375  0.5688  0.5623    0.1844
+3    Main     CONST  1040  0.4375  0.5625  0.4740    0.0000
+4    Main   TEXT_R1  1040  0.4375  0.5847  0.5703    0.1776
+5   Small        WB   798  0.4486  0.6585  0.7082    0.3786
+6   Small  WB_early   798  0.4486  0.5980  0.6133    0.2439
+7   Small      TEXT   798  0.4486  0.5683  0.5711    0.1525
+8   Small     CONST   798  0.4486  0.5514  0.4754    0.0000
+9   Small   TEXT_R1   798  0.4486  0.5766  0.5778    0.1585
+10    GPT        WB   242  0.4008  0.6959  0.7436    0.4521
+11    GPT  WB_early   242  0.4008  0.6430  0.6580    0.4107
+12    GPT      TEXT   242  0.4008  0.5707  0.5584    0.2897
+13    GPT     CONST   242  0.4008  0.5992  0.4248    0.0000
+14    GPT   TEXT_R1   242  0.4008  0.6116  0.5697    0.2405
+
+(a) WB - arm, problem-cluster bootstrap 95% CI
+    track        vs   d_acc  d_acc_lo  d_acc_hi  d_auroc  d_auroc_lo  d_auroc_hi
+0    Main      TEXT  0.0984    0.0631    0.1375   0.1479      0.1078      0.1913
+1    Main     CONST  0.1047    0.0574    0.1531   0.2552      0.2012      0.3083
+2    Main  WB_early  0.0588    0.0283    0.0899   0.0959      0.0653      0.1300
+3    Main   TEXT_R1  0.0825    0.0467    0.1210   0.1406      0.1026      0.1833
+4   Small      TEXT  0.0902    0.0488    0.1351   0.1355      0.0886      0.1874
+5   Small     CONST  0.1071    0.0599    0.1579   0.2628      0.2010      0.3264
+6   Small  WB_early  0.0605    0.0255    0.0980   0.0945      0.0587      0.1320
+7   Small   TEXT_R1  0.0820    0.0424    0.1249   0.1296      0.0850      0.1784
+8     GPT      TEXT  0.1252    0.0601    0.1903   0.1867      0.1158      0.2608
+9     GPT     CONST  0.0967   -0.0014    0.1918   0.3563      0.2450      0.4567
+10    GPT  WB_early  0.0529    0.0115    0.0966   0.0866      0.0409      0.1369
+11    GPT   TEXT_R1  0.0843    0.0178    0.1529   0.1744      0.1049      0.2499
+
+WB holdout score vs independent R0sub: n 157/157, max|d| 2.13e-06
+
+(b) holdouts
+   holdout       arm   n  correct  auroc  pred_pos
+0       TM        WB  71       47  0.737     0.592
+1       TM  WB_early  71       42  0.693     0.521
+2       TM      TEXT  71       40  0.707     0.380
+3       TM     CONST  71       19  0.450     0.000
+4       TM   TEXT_R1  71       40  0.700     0.408
+5       TM    ALWAYS  71       52  0.500     1.000
+6       TS        WB  34       22  0.733     0.588
+7       TS  WB_early  34       18  0.600     0.412
+8       TS      TEXT  34       17  0.675     0.324
+9       TS     CONST  34       10  0.540     0.000
+10      TS   TEXT_R1  34       19  0.704     0.382
+11      TS    ALWAYS  34       24  0.500     1.000
+12      DS        WB  52       10  0.441     0.942
+13      DS  WB_early  52       18  0.308     0.596
+14      DS      TEXT  52       28  0.443     0.288
+15      DS     CONST  52       41  0.500     0.000
+16      DS   TEXT_R1  52       27  0.415     0.346
+17      DS    ALWAYS  52       11  0.500     1.000
+
+WB - arm correct (problem bootstrap)
+  holdout        vs  d_correct    lo    hi  wb_only  arm_only
+0      TM      TEXT          7  -8.4  19.2       18        11
+1      TM     CONST         28   7.9  42.6       35         7
+2      TM  WB_early          5  -4.1  13.8       10         5
+3      TS      TEXT          5  -5.3  14.6       11         6
+4      TS     CONST         12   0.0  22.1       16         4
+5      TS  WB_early          4  -1.3  10.4        6         2
+6      DS      TEXT        -18 -28.0  -7.0        8        26
+7      DS     CONST        -31 -41.0 -20.0        9        40
+8      DS  WB_early         -8 -16.0   0.0        6        14
+
+(c) OOF Spearman rho to pass-rate logit
+arm                        CONST   TEXT  TEXT_R1     WB  WB_early
+cfg                                                              
+DeepSeek-R1-0528-Qwen3-8B -0.063  0.350    0.407  0.530     0.304
+Olmo-3-7B-Think           -0.096  0.370    0.426  0.618     0.430
+Qwen3.5-4B                -0.119  0.368    0.418  0.643     0.419
+Skywork-OR1-Math-7B       -0.086  0.352    0.386  0.592     0.398
+gpt-oss-120b-high         -0.089  0.207    0.314  0.441     0.317
+gpt-oss-120b-low          -0.051  0.329    0.422  0.562     0.472
+gpt-oss-120b-medium       -0.075  0.337    0.437  0.555     0.476
+pool300 subset
+arm                        CONST   TEXT  TEXT_R1     WB  WB_early
+cfg                                                              
+DeepSeek-R1-0528-Qwen3-8B -0.072  0.278    0.381  0.506     0.273
+Olmo-3-7B-Think           -0.083  0.358    0.413  0.602     0.421
+Qwen3.5-4B                -0.184  0.281    0.342  0.594     0.381
+Skywork-OR1-Math-7B       -0.076  0.338    0.390  0.650     0.430
+gpt-oss-120b-high         -0.089  0.207    0.314  0.441     0.317
+gpt-oss-120b-low          -0.051  0.329    0.422  0.562     0.472
+gpt-oss-120b-medium       -0.075  0.337    0.437  0.555     0.476
+saved <release>/pipeline/ablation/out
+
+real	1m18.002s
+user	2m36.189s
+sys	0m2.253s

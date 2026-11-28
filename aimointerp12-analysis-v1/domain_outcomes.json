@@ -1,0 +1,29 @@
+{
+  "configuration": "Qwen3.5-4B",
+  "bootstrap_seed": 1,
+  "problem_resamples": 2000,
+  "all_Qwen_candidates_with_observed_domain_accuracy": {
+    "problems": 273,
+    "accepted_variants": 520,
+    "accuracy_lower": 75,
+    "accuracy_unchanged": 143,
+    "accuracy_higher": 55,
+    "spearman": -0.09397139686330769,
+    "percentile_95_ci": [
+      -0.216366431827209,
+      0.027087775925477387
+    ]
+  },
+  "perfect_observed_base_accuracy": {
+    "problems": 171,
+    "accepted_variants": 326,
+    "accuracy_lower": 29,
+    "accuracy_unchanged": 142,
+    "accuracy_higher": 0,
+    "spearman": -0.11657762106013407,
+    "percentile_95_ci": [
+      -0.2640582030602903,
+      0.04310643349863302
+    ]
+  }
+}

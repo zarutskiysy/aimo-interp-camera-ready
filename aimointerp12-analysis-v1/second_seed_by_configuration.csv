@@ -1,0 +1,15 @@
+cfg,cells,initial_positive,pooled_positive,population
+DeepSeek-R1-0528-Qwen3-8B,105,34,21,All complete cases
+Olmo-3-7B-Think,109,32,20,All complete cases
+Qwen3.5-4B,214,76,58,All complete cases
+Skywork-OR1-Math-7B,249,98,82,All complete cases
+gpt-oss-120b-high,40,14,11,All complete cases
+gpt-oss-120b-low,76,18,16,All complete cases
+gpt-oss-120b-medium,79,25,19,All complete cases
+DeepSeek-R1-0528-Qwen3-8B,87,34,21,Complete calibration cases
+Olmo-3-7B-Think,88,32,20,Complete calibration cases
+Qwen3.5-4B,179,76,58,Complete calibration cases
+Skywork-OR1-Math-7B,207,98,82,Complete calibration cases
+gpt-oss-120b-high,34,14,11,Complete calibration cases
+gpt-oss-120b-low,58,18,16,Complete calibration cases
+gpt-oss-120b-medium,63,23,18,Complete calibration cases

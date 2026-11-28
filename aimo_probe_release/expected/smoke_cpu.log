@@ -1,0 +1,24 @@
+main_076_fast.zip: OK
+small_076_probe.zip: OK
+DeepSeek-R1-0528-Qwen3-8B  train problems 600, C cells 124, max|OOF - probe_cells| 2.64e-07
+Olmo-3-7B-Think            train problems 600, C cells 121, max|OOF - probe_cells| 2.69e-07
+Qwen3.5-4B                 train problems 600, C cells 251, max|OOF - probe_cells| 2.95e-07
+Skywork-OR1-Math-7B        train problems 600, C cells 302, max|OOF - probe_cells| 2.44e-07
+gpt-oss-120b-high          train problems 300, C cells 52, max|OOF - probe_cells| 2.02e-07
+gpt-oss-120b-low           train problems 300, C cells 91, max|OOF - probe_cells| 2.07e-07
+gpt-oss-120b-medium        train problems 300, C cells 99, max|OOF - probe_cells| 2.35e-07
+OOF max|d| 2.95e-07
+calibration {'coef': 0.8132279110396575, 'intercept': -1.4530006433322615, 'train_n': 1040, 'train_prior': 0.4375}
+bundle meta {'coef': 0.8132279110396575, 'intercept': -1.4530006433322615, 'prior_shift': 0.0, 'train_n': 1040, 'train_prior': 0.4375, 'calib': 'ours_conj'}
+|d coef| 0.00e+00, |d intercept| 0.00e+00, n 1040 vs 1040, prior 0.4375 vs 0.4375
+OK
+conj: n 1040, robust 0.438, AUROC 0.715, in-sample acc 0.667, predicted robust 0.395
+official train (card rule, другая разметка): predicted robust 0.592, acc 0.662, always True 0.732
+{'coef': 0.8132279110396575, 'intercept': -1.4530006433322615, 'prior_shift': 0.0, 'train_n': 1040, 'train_prior': 0.4375, 'calib': 'ours_conj'}
+{'cfg': 'Qwen3.5-4B', 'n': 600, 'alpha': 10000.0, 'mu_max_difference': 1.1761983254032771e-07, 'sd_max_difference': 2.8349553038431452e-08, 'weight_max_difference': 1.1641532182693481e-09, 'bias_difference': 0.0}
+{'cfg': 'Olmo-3-7B-Think', 'n': 600, 'alpha': 10000.0, 'mu_max_difference': 4.83194988021296e-07, 'sd_max_difference': 1.0622602308885121e-07, 'weight_max_difference': 9.313225746154785e-10, 'bias_difference': 5.960464477539063e-08}
+{'cfg': 'gpt-oss-120b-medium', 'n': 300, 'alpha': 3162.2776601683795, 'mu_max_difference': 6.0221354260647786e-05, 'sd_max_difference': 4.796327175426995e-06, 'weight_max_difference': 1.3969838619232178e-09, 'bias_difference': 1.1920928955078125e-07}
+{'cfg': 'Skywork-OR1-Math-7B', 'n': 600, 'alpha': 10000.0, 'mu_max_difference': 1.8310546892053026e-06, 'sd_max_difference': 5.8800714075601945e-08, 'weight_max_difference': 9.313225746154785e-10, 'bias_difference': 0.0}
+{'cfg': 'gpt-oss-120b-low', 'n': 300, 'alpha': 3162.2776601683795, 'mu_max_difference': 0.00010416666646051453, 'sd_max_difference': 2.4829274423154857e-06, 'weight_max_difference': 1.862645149230957e-09, 'bias_difference': 0.0}
+{'cfg': 'DeepSeek-R1-0528-Qwen3-8B', 'n': 600, 'alpha': 10000.0, 'mu_max_difference': 1.2207031261368684e-06, 'sd_max_difference': 7.434951365681286e-08, 'weight_max_difference': 9.313225746154785e-10, 'bias_difference': 0.0}
+{'cfg': 'gpt-oss-120b-high', 'n': 300, 'alpha': 3162.2776601683795, 'mu_max_difference': 0.00010416666646051453, 'sd_max_difference': 4.393542781144788e-06, 'weight_max_difference': 1.0040821507573128e-09, 'bias_difference': 0.0}

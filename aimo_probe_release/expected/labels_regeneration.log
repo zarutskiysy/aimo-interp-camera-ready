@@ -1,0 +1,8 @@
+Regeneration of the shipped analysis/out files from the round-1 answer texts (gen/runs, 1.2 GB, not shipped),
+with the shipped script revisions, scikit-learn 1.9.1 / pandas 3.0.6, CPU:
+
+RUNS=<round-1 runs> python analysis/collect.py      -> passrates.parquet (3552 x 11) IDENTICAL, samples.parquet (30432 x 7) IDENTICAL
+RUNS=<round-1 runs> python analysis/labels.py       -> labels.parquet (1341 x 14) IDENTICAL            (0.8 s)
+RUNS=<round-1 runs> python analysis/labels_conj.py  -> labels_conj.parquet (1259 x 14) IDENTICAL       (34 s)
+                                                       "all: conj robust 0.363 on 1259, conj_clear robust 0.450 on 1016"
+calibration population: C cells with a card-rule label and a conj label = 1040, conj prior 0.4375

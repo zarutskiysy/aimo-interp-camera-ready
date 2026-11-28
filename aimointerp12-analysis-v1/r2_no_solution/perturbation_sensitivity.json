@@ -1,0 +1,36 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "checkpoint": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "layer": 22,
+  "pooling": "last",
+  "forward_path": "shipped truncated decoder, bf16",
+  "extraction_seconds": 17.516492152004503,
+  "peak_allocated_mib": 7657.1552734375,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "bootstrap_seed": 1,
+  "cluster_resamples": 2000,
+  "eligible_pool": 422,
+  "statistics": {
+    "no_solution_round2": {
+      "pairs": 678,
+      "source_problems": 422,
+      "spearman": 0.9394636355980045,
+      "spearman_ci": [
+        0.9207284105337928,
+        0.9520857649998095
+      ],
+      "mean_change": -0.03153007791808925,
+      "mean_change_ci": [
+        -0.062398495833360525,
+        -0.0015434950135975874
+      ]
+    }
+  },
+  "input_sha256": {
+    "pool.parquet": "e2a0689624adf6524acf24420010ed0a222297f00ac4a42d552b163d4893f8c9",
+    "nosol_variants.parquet": "dba387ba8d716ed32d066fef28c08f09a3955e347a7d9c567f6b6403580baafc",
+    "nosol_input_r2.parquet": "6e6e810e91e6df4643b0a96051558404b75dbb4178fa089d58a6cd09523bbac2",
+    "Qwen__Qwen3.5-4B.npz": "f8769f707e0dde666b3f160da670a83df1636b105a536cdb56039bc6caa999b5",
+    "core.py": "41d421b153aae45f08402150ebe6c4ad04da4bb89dbe746e6f69480863bf235d"
+  }
+}

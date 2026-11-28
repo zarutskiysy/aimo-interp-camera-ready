@@ -1,0 +1,12 @@
+{
+ "arm": "ZAVG",
+ "score": "coef * ((p_wb - mu_wb)/sd_wb + (p_text - mu_text)/sd_text)/2 + intercept",
+ "mu_wb": 1.408287993646585,
+ "sd_wb": 1.0633542012315016,
+ "mu_text": 1.2020650972102238,
+ "sd_text": 0.8534069913348524,
+ "coef": 0.7634152809979092,
+ "intercept": -0.283643293162205,
+ "train_n": 1040,
+ "train_prior": 0.4375
+}

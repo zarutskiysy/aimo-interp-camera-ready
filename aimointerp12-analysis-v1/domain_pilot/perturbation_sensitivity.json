@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "checkpoint": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "layer": 22,
+  "pooling": "last",
+  "forward_path": "shipped truncated decoder, bf16",
+  "extraction_seconds": 36.83953019499313,
+  "peak_allocated_mib": 7690.849609375,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "bootstrap_seed": 1,
+  "cluster_resamples": 2000,
+  "eligible_pool": 543,
+  "statistics": {
+    "domain": {
+      "pairs": 1035,
+      "source_problems": 543,
+      "spearman": 0.9252628937149907,
+      "spearman_ci": [
+        0.9086700331400734,
+        0.9376618676503444
+      ],
+      "mean_change": -0.1651145282574898,
+      "mean_change_ci": [
+        -0.20190763804728584,
+        -0.12676770959557013
+      ]
+    },
+    "no_solution_pilot": {
+      "pairs": 30,
+      "source_problems": 18,
+      "spearman": 0.6756521963093252,
+      "spearman_ci": [
+        0.2344517417592303,
+        0.9460861128084047
+      ],
+      "mean_change": -0.09126907189687093,
+      "mean_change_ci": [
+        -0.38032688539769416,
+        0.13298532409327357
+      ]
+    }
+  },
+  "input_sha256": {
+    "pool.parquet": "e2a0689624adf6524acf24420010ed0a222297f00ac4a42d552b163d4893f8c9",
+    "llm_variants.parquet": "b0709cee4f832f5ed2c64dd7ccb5a32f408d897775f0f92b8b36fc007f0bb217",
+    "nosol_pilot_kept.parquet": "bb7f9aed101032e17dfe1fe2e160a5a5da3155ea4a9b4b1111493c244b27c45a",
+    "Qwen__Qwen3.5-4B.npz": "f8769f707e0dde666b3f160da670a83df1636b105a536cdb56039bc6caa999b5",
+    "core.py": "41d421b153aae45f08402150ebe6c4ad04da4bb89dbe746e6f69480863bf235d"
+  }
+}
