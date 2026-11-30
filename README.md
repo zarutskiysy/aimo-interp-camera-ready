@@ -7,15 +7,11 @@ Code for *A Prompt Probe Predicts Difficulty, Not Fragility: Stacking a Pass-Rat
 
 Both snapshots retain the files and checksums of their source archives.
 
-The two inputs too large for this repository are on Hugging Face at https://huggingface.co/datasets/zarutskiysy/aimo-interp-sub12-data (CC BY 4.0):
-- the round-1 answer texts (106,158 answers, 1.2 GB);
-- the all-layer pool activations (14 GB).
-
-Point `AIMO_RUNS` and `AIMO_ACTS` at the downloaded `round1_answers/` and `activations/` folders. Answers and activations on organizer problems are not redistributed. Fetch the organizer data with `label_audit/fetch.sh` and regenerate them.
+Two inputs are too large for this repository: the round-1 answer texts (106,158 answers, 1.2 GB) and the all-layer activation cache (41 GB). The commands in the [historical pipeline instructions](aimo_probe_release/README.md) regenerate them, and the authors share them on request. Data on organizer problems is not redistributed; fetch it with `label_audit/fetch.sh`.
 
 ## License
 
-The code is released under the Apache License 2.0 (see [`LICENSE`](LICENSE)). The data files in this repository and in the Hugging Face dataset are released under CC BY 4.0. The source problems and model outputs keep the terms of their original datasets and models.
+The code is released under the Apache License 2.0 (see [`LICENSE`](LICENSE)). The data files in this repository are released under CC BY 4.0. The source problems and model outputs keep the terms of their original datasets and models.
 
 ## Reproduce the results on CPU
 
