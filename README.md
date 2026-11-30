@@ -2,7 +2,7 @@
 
 Code for *A Prompt Probe Predicts Difficulty, Not Fragility: Stacking a Pass-Rate Probe and Text to Predict Robustness* by Veronica Veselova, Semyon Zarutskiy, Nikita Glazkov, and Ilya Makarov (NeurIPS 2026 AIMO Interpretability Challenge workshop).
 
-- [`aimo_probe_release/`](aimo_probe_release/) contains the [original OpenReview supplement](https://openreview.net/attachment?id=ofbgRgFMYi&name=supplementary_material), including the submitted Main and Small stacks, the earlier probes, and the cached data for the historical experiments.
+- [`aimo_probe_release/`](aimo_probe_release/) contains the original OpenReview supplement (the OpenReview attachment requires a login, so this folder is its public copy), including the submitted Main and Small stacks, the earlier probes, and the cached data for the historical experiments.
 - [`aimointerp12-analysis-v1/`](aimointerp12-analysis-v1/) contains the camera-ready analysis scripts, saved cross-validation scores, paired perturbation scores, and label counts.
 
 Both snapshots retain the files and checksums of their source archives.
